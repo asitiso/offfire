@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="760" viewBox="0 0 480 760" preserveAspectRatio="xMidYMid slice">
+<title>등불 밤시장: 천막과 오래된 돌길</title>
+<defs>
+ <linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#171426"/><stop offset=".6" stop-color="#49334b"/><stop offset="1" stop-color="#624555"/></linearGradient>
+ <linearGradient id="walk" x2="0%" y2="100%"><stop stop-color="#61474c"/><stop offset=".42" stop-color="#3b334b"/><stop offset="1" stop-color="#28283c"/></linearGradient>
+ <linearGradient id="cloth" x1="0" y1="0" x2="80%" y2="100%"><stop stop-color="#a76162"/><stop offset="1" stop-color="#623a54"/></linearGradient>
+ <linearGradient id="sage" x2="88%" y2="100%"><stop stop-color="#649b84"/><stop offset="1" stop-color="#36565f"/></linearGradient>
+ <linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#ffd98c"/><stop offset="1" stop-color="#9a5460"/></linearGradient>
+ <radialGradient id="haze"><stop stop-color="#ffb872" stop-opacity=".34"/><stop offset="1" stop-color="#ffb872" stop-opacity="0"/></radialGradient>
+ <radialGradient id="shade"><stop offset=".61" stop-color="#111724" stop-opacity="0"/><stop offset="1" stop-color="#131322" stop-opacity=".54"/></radialGradient>
+ <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5m2-5v5M0 2h5" stroke="#f6bf9d" stroke-opacity=".12" stroke-width=".45"/></pattern>
+ <pattern id="wood" width="11" height="24" patternUnits="userSpaceOnUse"><path d="M0 0v24m4-20v11m3 4v3" stroke="#d79693" stroke-opacity=".24" stroke-width=".8"/></pattern>
+ <pattern id="scales" width="22" height="10" patternUnits="userSpaceOnUse"><path d="M-11 0Q0 16 11 0Q22 16 33 0" fill="none" stroke="#d3959d" stroke-opacity=".26" stroke-width="1.1"/></pattern>
+ <symbol id="lantern" viewBox="-13 -16 26 42"><path d="M0-16v8m0 29v5" stroke="#a36e62" stroke-width="1.5"/><path d="M-8-8h16c8 7 7 20 0 26H-8c-7-6-8-19 0-26Z" fill="currentColor" stroke="#602d43"/><path d="M-4-8Q-12 4-4 18m8-26q8 12 0 26M0-8v26" stroke="#513149" stroke-opacity=".55" fill="none"/><path d="M-8-8H8m-16 26H8" stroke="#e3a573" stroke-width="1.4"/><path d="M-3 22v3m6-3v3" stroke="#c48a6c"/></symbol>
+ <symbol id="window" viewBox="0 0 30 44"><path d="M2 40V16Q15-4 28 16v24Z" fill="#b47972" stroke="#2d2436" stroke-width="3"/><path d="M15 7v33M3 22h24" stroke="#4d384b" stroke-width="2"/><path d="M0 40h30v3H0z" fill="#69526a"/></symbol>
+ <symbol id="crate" viewBox="0 0 42 27"><path d="M0 8l9-8h28l5 8v18H0Z" fill="#715366" stroke="#352b43"/><path d="M0 9h42m-42 7h42m-42 6h42M5 10l32 15m0-15L5 25" stroke="#b17b73" stroke-opacity=".7"/></symbol>
+</defs>
+<rect width="480" height="760" fill="url(#sky)"/>
+<g fill="#f4c6a9" opacity=".58"><circle cx="258" cy="38" r="1.1"/><circle cx="191" cy="57" r="1.3"/><circle cx="291" cy="58" r=".9"/><circle cx="226" cy="29" r="1.2"/><circle cx="164" cy="36" r=".8"/><circle cx="324" cy="23" r="1"/></g>
+<path d="M0 218V126h55V92h58v46h45v25h25v-21h44v15h25v-46h49v55h38v-41h40v25h101v129H0Z" fill="#322943"/>
+<path d="M172 197v-43h36v18h17v-63h28v85h12v-39h38v-54h25v108" fill="#58415a" opacity=".64"/>
+<path d="M208 241v-32l20-20h43l18 20v32" fill="#46384d" stroke="#766073" stroke-width="3"/>
+<path d="M231 236v-19q15-21 33 0v19" fill="#a27062"/>
+<ellipse cx="249" cy="235" rx="113" ry="101" fill="url(#haze)"/>
+<path d="M209 238 0 434v326h480V430L285 238Z" fill="url(#walk)"/>
+<g fill="none" stroke="#9c7d82" opacity=".32"><path d="M229 240 70 760m175-519-33 520m16-521 57 520m-28-518 146 518m-135-518 220 510M213 248 0 636"/><path d="M185 268q62 8 127 0m-154 25q86 9 190 0m-220 36q115 15 249 0M80 377q168 24 346 0M33 441q192 34 418 0M0 510q214 40 480 3M0 600q230 59 480 2M0 710q223 52 480-8" stroke-width="2"/>
+<path d="M190 295l-15 39m118-38 14 40m-85 0-5 49m116-51 26 47M101 379l-30 67m286-1 27 74M170 457l-13 63m127-59 9 74M70 530l-30 78m173-71-3 84m221-92 32 77M130 628l-22 94m213-97 22 107" stroke-width="1.6"/></g>
+<!-- Near shop row: contrasting angled planes and hand-sewn canopies -->
+<path d="M0 83 136 91l71 94v88L0 397Z" fill="#664459" stroke="#3a2b40" stroke-width="4"/>
+<path d="M0 122 142 121v191L0 398Z" fill="#50374d"/><path d="M143 121l64 64v88l-64 40Z" fill="#765367"/>
+<path d="M0 73 130 77l81 100-40 4-42-52L0 123Z" fill="#52364d" stroke="#66435a" stroke-width="4"/><path d="M0 73 130 77l81 100-40 4-42-52L0 123Z" fill="url(#scales)"/>
+<path d="M0 154h140m-139 58h139m4-64 61 51M141 199l66 33" stroke="#886477" stroke-width="2" opacity=".7"/>
+<use href="#window" x="27" y="140" width="34" height="49"/><use href="#window" x="79" y="144" width="33" height="46"/><use href="#window" x="155" y="175" width="25" height="38"/>
+<path d="M0 239 120 213l46 42-166 61z" fill="url(#cloth)" stroke="#ad7474" stroke-width="2"/>
+<path d="M0 239 120 213l46 42-166 61z" fill="url(#weave)"/><path d="M0 262 131 222l8 8L0 285Zm43-31 61-14 36 48-19 8Zm-21 64-22 9 23-70 13-3Z" fill="#e4a07c" opacity=".26"/>
+<path d="M0 315 165 255v15q-10 13-22 6-10 14-23 9-11 14-24 8-12 16-27 10-12 14-30 10-12 17-39 16Z" fill="#884957" stroke="#b78179" stroke-width="1.3"/>
+<path d="M5 328v88m142-148v67" stroke="#4a3043" stroke-width="7"/><path d="M12 360 126 319v26L12 395Z" fill="#352d43" stroke="#936373" stroke-width="3"/><path d="M10 373 127 327v20L12 393Z" fill="url(#wood)"/>
+<!-- Far right stockroom and teal canopy -->
+<path d="M480 78 344 105l-48 78v91l184 129Z" fill="#534052" stroke="#342940" stroke-width="4"/>
+<path d="M480 78 344 105l-48 78 32-7 28-45 124-6Z" fill="#674656"/><path d="M480 78 344 105l-48 78 32-7 28-45 124-6Z" fill="url(#scales)"/>
+<path d="M480 126 364 139v183l116 81Z" fill="#43394f"/><path d="M480 171 364 162l-67 53m183 5-116-26-67 45" stroke="#866177" stroke-width="2" opacity=".6"/>
+<use href="#window" x="392" y="159" width="34" height="46"/><use href="#window" x="442" y="153" width="32" height="46"/><use href="#window" x="334" y="174" width="23" height="34" opacity=".7"/>
+<path d="M316 250l44-43 120 39v77Z" fill="url(#sage)" stroke="#7d9985" stroke-width="2"/><path d="M316 250l44-43 120 39v77Z" fill="url(#weave)"/>
+<path d="M347 264l-15-7 46-44 13 4zm45 21-14-6 42-53 14 4zm42 19-13-6 35-59 13 5Z" fill="#bbbaa0" opacity=".3"/>
+<path d="M316 250v15q11 12 25 9 10 15 24 10 10 17 24 11 12 16 26 12 12 15 28 12 12 15 37 16v-12Z" fill="#46646b" stroke="#85a391"/>
+<path d="M329 273v64m139-7v94" stroke="#372b42" stroke-width="6"/><path d="m345 312 125 62v24l-125-64Z" fill="#5b4c60" stroke="#a9757d" stroke-width="2"/><path d="m345 319 125 62v17l-125-64Z" fill="url(#wood)"/>
+<g fill="#a9776f" opacity=".7"><circle cx="360" cy="315" r="5"/><circle cx="369" cy="316" r="5"/><circle cx="378" cy="323" r="6"/><circle cx="391" cy="330" r="7"/><circle cx="404" cy="338" r="7"/><circle cx="413" cy="341" r="6"/></g>
+<use href="#crate" x="5" y="402" width="69" height="44"/><use href="#crate" x="388" y="412" width="61" height="40"/><use href="#crate" x="420" y="440" width="66" height="43"/>
+<!-- Overhead cord runs at top edge; hues remain quieter than puzzle pieces -->
+<path d="M-15 67Q111 142 242 101T499 62M75 117q148 94 323-14" stroke="#281e35" stroke-width="2" fill="none"/>
+<g opacity=".88">
+<use href="#lantern" x="29" y="69" width="26" height="44" color="#b56767"/><use href="#lantern" x="99" y="89" width="25" height="43" color="#d09868"/><use href="#lantern" x="165" y="91" width="23" height="40" color="#b86577"/><use href="#lantern" x="229" y="84" width="22" height="39" color="#e3a871"/><use href="#lantern" x="294" y="65" width="24" height="41" color="#a78091"/><use href="#lantern" x="381" y="52" width="26" height="44" color="#cf8969"/><use href="#lantern" x="451" y="45" width="25" height="43" color="#b96371"/>
+</g>
+<g opacity=".5"><use href="#lantern" x="181" y="146" width="15" height="28" color="#c58b6d"/><use href="#lantern" x="247" y="147" width="15" height="27" color="#be7c79"/><use href="#lantern" x="306" y="129" width="15" height="27" color="#c69a73"/></g>
+<!-- Edge silhouettes and worn lower stones -->
+<path d="M0 547q31-27 41-11l17 80-58 34zm480 12q-35-14-47 3l-16 84 63 40Z" fill="#433649"/>
+<path d="M0 558q29-16 41-8m-41 22 43-9m437 9-50-4m50 18-53-8" stroke="#8f626d" stroke-width="2" opacity=".7"/>
+<g fill="none" stroke="#8d737c" opacity=".45"><path d="M9 682l54-15 31 9 49-10m-26 67 52-13 48 4 31-13m61-31 48 10 66-16 33 9M51 734l22-8m365-13 22 11"/></g>
+<path d="M0 666q10-34 34-42-2 22-19 36 33-21 39-11-11 20-54 32m480-10q-8-36-30-44 0 17 14 28-26-14-33-5 13 19 49 36" fill="#565265"/>
+<rect width="480" height="760" fill="url(#shade)"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="760" viewBox="0 0 480 760">
+<title>첫빛 옥상정원</title>
+<defs>
+<linearGradient id="pinkSky" x2="0%" y2="100%"><stop stop-color="#27223e"/><stop offset=".33" stop-color="#66506d"/><stop offset=".72" stop-color="#ab6e78"/><stop offset="1" stop-color="#e2a086"/></linearGradient>
+<linearGradient id="slate" x2="0%" y2="100%"><stop stop-color="#605467"/><stop offset=".42" stop-color="#423e56"/><stop offset="1" stop-color="#292b41"/></linearGradient>
+<linearGradient id="brickRoof" x2="100%" y2="100%"><stop stop-color="#946372"/><stop offset="1" stop-color="#52465f"/></linearGradient>
+<radialGradient id="dawnHalo"><stop stop-color="#f8c09a" stop-opacity=".55"/><stop offset="1" stop-color="#f8c09a" stop-opacity="0"/></radialGradient>
+<pattern id="parapetBrick" width="30" height="14" patternUnits="userSpaceOnUse"><path d="M0 .5h30M0 7.5h30M6 0v7m15 1v6" fill="none" stroke="#edada1" stroke-opacity=".28" stroke-width=".9"/></pattern>
+<pattern id="deckGrain" width="24" height="19" patternUnits="userSpaceOnUse"><path d="M2 2 7 1m8 11 6 1M5 16h4" stroke="#c9b6c4" stroke-opacity=".19" stroke-width=".6"/></pattern>
+<symbol id="roofWindow" viewBox="0 0 12 23"><path d="M1 22V6Q6-3 11 6v16Z" fill="#ba9296" stroke="#594b66"/><path d="M6 3v19M1 12h10" stroke="#675473" stroke-width="1"/></symbol>
+<symbol id="waterTank" viewBox="0 0 67 86"><path d="M17 80l3-38m29 38-3-38M14 70h39M19 54l29 15m-29 0 29-15" stroke="#514458" stroke-width="3" fill="none"/><path d="M8 19 32 4l27 15v30Q33 61 8 49Z" fill="#67586e" stroke="#9a7789" stroke-width="1.4"/><path d="M4 20 32 3l30 17q-32 11-58 0Z" fill="#8b687d" stroke="#b08796" stroke-width="1.4"/><path d="M11 28q23 9 45 0M11 42q23 9 45 0m-41-12v15m9-12v17m10-16v17m10-17v15m9-18v15" stroke="#b08b8f" stroke-opacity=".6" fill="none"/></symbol>
+<symbol id="planter" viewBox="0 0 95 109"><path d="M8 73h80l-10 33H18Z" fill="#675365" stroke="#9a7784" stroke-width="1.7"/><ellipse cx="48" cy="74" rx="40" ry="10" fill="#3f394a" stroke="#9c7882" stroke-width="1.4"/><path d="M45 74l4-65m0 54L28 35m21 20 22-21M35 71 20 55m33 18 28-21" stroke="#748879" fill="none" stroke-width="2"/><path d="M49 23Q34 15 40 4q13 2 9 19m1 12q9-18 22-18-4 15-22 18m-14 8Q17 44 17 26q14 1 19 17m12 18q-19-2-19-17 13 2 19 17m15-17q3-15 20-16-3 14-20 16m-38 23Q7 68 5 52q13 0 20 15m37 4q16-19 28-14-8 13-28 14" fill="#657f78" stroke="#93a08a" stroke-width=".8"/><path d="M13 83h69m-66 10h64" stroke="#a5838a" opacity=".5"/></symbol>
+</defs>
+<rect width="480" height="760" fill="url(#pinkSky)"/>
+<ellipse cx="305" cy="162" rx="120" ry="117" fill="url(#dawnHalo)"/>
+<path d="M275 177a29 29 0 0 1 58 0Z" fill="#f5b596" opacity=".68"/>
+<g fill="none" stroke="#d9a0a9" opacity=".32"><path d="M7 119q69-27 153-11t172-6m-302 37q69-16 123-12m191-13q57-15 126-12m-123 53q72-19 131-18" stroke-width="1.7"/><path d="M280 160h53m-43-9h27"/></g>
+<!-- Layered city and roof silhouettes -->
+<path d="M0 208v-46h39v-20h32v26h24v-35h35v39h29v-15h28v34h29v-41h47v34h27v-17h42v21h32v-51h50v34h21v-14h45v108H0Z" fill="#67516b"/>
+<path d="M0 228v-49l50-29 45 35 22-9 39 28h16v-23l20-19 22 20v18h21v-13l30-15 32 17v21h32l25-22 25 16 26-22 75 28v88H0Z" fill="#54465f"/>
+<path d="M0 212l58-29 58 25v100H0Zm480-18-62-35-58 39v95h120Z" fill="#61516a" stroke="#987386" stroke-width="2"/>
+<path d="M0 210l58-27 59 25-9 14-49-21L0 227Zm480-18-62-33-58 39 9 9 49-30 62 32Z" fill="#483d55" stroke="#aa8192" stroke-width="1.4"/>
+<use href="#roofWindow" x="21" y="236" width="17" height="29"/><use href="#roofWindow" x="51" y="219" width="16" height="27"/><use href="#roofWindow" x="83" y="239" width="16" height="28"/><use href="#roofWindow" x="401" y="211" width="17" height="30"/><use href="#roofWindow" x="443" y="219" width="17" height="30"/>
+<use href="#waterTank" x="0" y="102" width="80" height="103"/><use href="#waterTank" x="352" y="111" width="45" height="56" opacity=".73"/>
+<path d="M141 153v30m-8-24h16m-11-9 9 11m270-37v32m-8-28h15m-8-4 8 10" stroke="#a17a9a" fill="none" stroke-width="1.4"/>
+<!-- Main rooftop deck and masonry side walls -->
+<path d="M115 288 363 277 480 428v332H0V430Z" fill="url(#slate)"/>
+<path d="M115 288 363 277 480 428v332H0V430Z" fill="url(#deckGrain)"/>
+<path d="M140 297 0 604m181-301-74 457m153-465 39 465m-81-461-13 461m98-466 93 466m-53-469 137 319" fill="none" stroke="#b6a0b0" stroke-opacity=".24" stroke-width="1.4"/>
+<path d="M122 325q144 8 236-6M111 355q147 10 278-8M85 398q158 13 332-8M60 459q178 20 370-3M25 532q236 18 444-7M0 627q251 34 480-3M0 728q248 25 480-3" fill="none" stroke="#a390a3" stroke-opacity=".27"/>
+<path d="M0 332l126-56 227-7 127 49v38l-126-57-228 7L0 377Z" fill="url(#brickRoof)" stroke="#4f4059" stroke-width="3"/><path d="M0 332l126-56 227-7 127 49v38l-126-57-228 7L0 377Z" fill="url(#parapetBrick)"/>
+<path d="M0 329l126-57 228-7 126 49v9l-127-49-225 8L0 341Z" fill="#a87b86"/>
+<path d="m0 385 77-49 14 13L0 443Zm480-19-67-39-20 13 87 89Z" fill="#746075" stroke="#9c7888" stroke-width="1.5"/>
+<path d="M2 447l52-46m-52 70 27-19m447-13-57-51m55 74-32-25" fill="none" stroke="#a38391" stroke-opacity=".61" stroke-width="2"/>
+<path d="M14 318v-43h26v30m392-4v-37h19v44" fill="#65516a" stroke="#a98894" stroke-width="2"/>
+<g opacity=".83"><use href="#planter" x="-17" y="349" width="85" height="103"/><use href="#planter" x="419" y="349" width="91" height="110"/><use href="#planter" x="-21" y="595" width="125" height="146"/><use href="#planter" x="379" y="606" width="119" height="139"/></g>
+<path d="M0 720 75 705 164 731l134-17 182 14v32H0Z" fill="#534458" stroke="#927486" stroke-width="2"/><path d="M0 728 75 711l90 27 134-17 181 14v25H0Z" fill="url(#parapetBrick)"/>
+<path d="M21 649l46-7m15 11 31 2m257-13 64 7m-64 7 23 1" stroke="#ae8e98" opacity=".54"/>
+</svg>

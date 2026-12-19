@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="760" viewBox="0 0 480 760">
+<title>안개 등대: 돌길 아래의 썰물</title>
+<defs>
+ <linearGradient id="fogSky" x2="0%" y2="100%"><stop stop-color="#242e45"/><stop offset=".48" stop-color="#506778"/><stop offset="1" stop-color="#94a9a7"/></linearGradient>
+ <linearGradient id="fogSea" x2="0%" y2="100%"><stop stop-color="#5d8190"/><stop offset="1" stop-color="#273d54"/></linearGradient>
+ <linearGradient id="fogRock" x2="100%" y2="100%"><stop stop-color="#686b7c"/><stop offset=".54" stop-color="#4f596c"/><stop offset="1" stop-color="#33394f"/></linearGradient>
+ <linearGradient id="fogPath" x2="0%" y2="100%"><stop stop-color="#6a737e"/><stop offset=".5" stop-color="#424a60"/><stop offset="1" stop-color="#293044"/></linearGradient>
+ <radialGradient id="fogVapor"><stop stop-color="#d7d7c9" stop-opacity=".41"/><stop offset="1" stop-color="#ccdbd2" stop-opacity="0"/></radialGradient>
+ <pattern id="stoneGrain" width="26" height="23" patternUnits="userSpaceOnUse"><path d="M4 8l3-1m8 7 4 1m-14 5h2m20-20-3 4" stroke="#b2b2ba" stroke-opacity=".21" stroke-width=".8"/></pattern>
+ <symbol id="seaCottage" viewBox="0 0 88 65"><path d="M7 27 27 9h50l9 18v34H7Z" fill="#677481" stroke="#94a3a4" stroke-width="1.5"/><path d="M2 29 24 7h51l11 22Z" fill="#48596b" stroke="#889e9f" stroke-width="1.6"/><path d="M10 25h71m-64-7h60m-55-6h55" stroke="#a0aca9" stroke-opacity=".42"/><path d="M27 17V3h7v6" fill="#656d7f" stroke="#9fa5a8"/><path d="M16 36h15v12H16Zm23 0h16v12H39Z" fill="#a3a7a0" stroke="#51596c"/><path d="M57 61V39h15v22M8 54h76" fill="none" stroke="#4b586d" stroke-width="2"/></symbol>
+</defs>
+<rect width="480" height="760" fill="url(#fogSky)"/>
+<path d="M0 139q29-5 59-24 39 6 74 40 39-28 76 1 32-42 60-49 33 14 58 4 57-27 91-12 32-9 62 10v132H0Z" fill="#607381" opacity=".69"/>
+<path d="M-6 192q52-23 119-27 64 7 115 23 40-28 86-19l115-25 59 16v108H-6Z" fill="#4c6578" opacity=".8"/>
+<path d="M0 198q53 4 103 3t133 4q111 4 244-9v564H0Z" fill="url(#fogSea)"/>
+<ellipse cx="205" cy="167" rx="251" ry="57" fill="url(#fogVapor)"/>
+<ellipse cx="389" cy="214" rx="145" ry="39" fill="url(#fogVapor)"/>
+<g stroke="#b5c6c2" stroke-opacity=".43" fill="none" stroke-width="1.25">
+ <path d="M0 221q96 8 180 2m84 4q104-5 216-1M35 243q80 11 167 0m72 6q132 11 206-3M0 266q102 12 183 0m122 6q78 13 175 1m-480 22q82 11 166 5m178 16q72 8 136-2"/>
+ <path d="M3 347q66 17 124 9m243-23q50 9 107 1M0 380q66 19 116 6m253 14q58 8 111-4M0 444q77 16 93 9m320 4q38 6 67 1M18 475q46 12 69 5m336 19 57 5"/>
+</g>
+<!-- High rock bluffs, stone cottages and quieter sheltered stone terrace -->
+<path d="M0 112 51 121l42 42 54 30-18 48 11 30-39 32-29 48-50 35-22-21Z" fill="url(#fogRock)" stroke="#8293a0" stroke-width="1.7"/>
+<path d="M0 161 57 169l38 38 40-5-6 37 11 33-40 43-26 37-51 36-23-22Z" fill="#485568"/>
+<path d="M0 161 57 169l38 38 40-5-6 37 11 33-40 43-26 37-51 36-23-22Z" fill="url(#stoneGrain)"/>
+<path d="m1 200 36-11 36 29 57 6m-130 21 40-18 28 31 62-15M0 279l33-14 41 28 36-12M0 320l35-15 33 34 26-9M1 345l31-9 21 21" fill="none" stroke="#81959e" stroke-opacity=".65" stroke-width="1.5"/>
+<path d="M480 126 434 122l-43 35-35 45-25 37 16 39 55 38 37 78 41 26Z" fill="url(#fogRock)" stroke="#899ca1" stroke-width="1.7"/>
+<path d="m482 195-45-30-37 23-32 16-37 35 16 40 58 45 34 70 41 26Z" fill="#47566b"/>
+<path d="m482 195-45-30-37 23-32 16-37 35 16 40 58 45 34 70 41 26Z" fill="url(#stoneGrain)"/>
+<path d="m480 202-46-11-20 21-61 9m127 22-48-20-30 27-67-2m145 39-43-38-37 26-54 3m134 66-41-27-25 19m66 51-37-24" fill="none" stroke="#8fa2a8" stroke-opacity=".57" stroke-width="1.5"/>
+<use href="#seaCottage" x="-12" y="92" width="88" height="65"/><use href="#seaCottage" x="48" y="130" width="67" height="49"/><use href="#seaCottage" x="389" y="103" width="71" height="53" opacity=".77"/><use href="#seaCottage" x="436" y="113" width="60" height="45"/>
+<path d="M127 256q35-11 79-32l88 10 63 49 15 62 60 25 46 103v287H0V544l53-132 48-41 10-68Z" fill="url(#fogPath)" stroke="#788c98" stroke-width="2.2"/>
+<path d="M127 256q35-11 79-32l88 10 63 49 15 62 60 25 46 103v287H0V544l53-132 48-41 10-68Z" fill="url(#stoneGrain)"/>
+<path d="m130 272 85-32 77 15 50 41 14 62 50 23 57 109M116 309l-4 72-47 40-45 107" fill="none" stroke="#a1b1b7" stroke-width="1.7" opacity=".67"/>
+<path d="M134 316q116 11 204-6m-214 46q107 20 225 0M96 407q142 16 290 0M60 463q203 30 359 1M34 527q201 38 419-5M13 601q235 37 464-7M0 688q237 37 480-4m-282-424-55 500m79-512-2 512m37-472 32 472m-2-465 98 465" fill="none" stroke="#a4b2bd" stroke-opacity=".24" stroke-width="1.2"/>
+<!-- Fence posts and rope trace the shore without competing with game controls. -->
+<g fill="none" stroke="#9aa7ac" stroke-width="1.6" stroke-opacity=".56" stroke-linecap="round">
+ <path d="M19 434v22m20-47v23m24-43v20m-44 31q11 3 20-20 13-1 24-24"/>
+ <path d="M420 394v20m19 11v20m19 13v22m-38-78q13 23 19 30 10 27 19 34"/>
+</g>
+<g fill="none" stroke="#adbdc2" stroke-width="1.4" stroke-linecap="round" opacity=".57">
+ <path d="M182 130q5-4 10 0 4-4 9-3m19 15q5-5 10-2 4-5 10-4m-103 14q4-3 7-1 4-4 7-2"/>
+</g>
+<g stroke="#879ba0" opacity=".54" stroke-width="1" fill="none">
+ <path d="M4 546l30-14 25 2 21-17m-79 42 39-16 12 4m392 21 25-14 11 5m-70 6 19-12 15 4m-430 111 24-15 14 3 31-15m329 15 19-7 27 7"/>
+</g>
+<!-- Tidal pools and exposed rock shelves -->
+<path d="M0 453q36-8 53 12l-10 56L0 534Zm480 24q-31 2-49 20l9 60 40 4Z" fill="#4c6b7b" stroke="#8fa4ae" stroke-width="1.5"/>
+<path d="M1 465q24-6 39 6m-38 12q22-6 33-1m-24 25 22-5m420 15q13-6 26-3m-28 15q10 4 29 1" fill="none" stroke="#a6bab9" opacity=".61"/>
+<path d="M0 601q43-36 72-26l20 18-25 40L0 662Zm480-8q-37-33-62-23l-20 26 29 42 53 20Z" fill="#48566b" stroke="#748995" stroke-width="2"/>
+<path d="M0 616 55 585l19 10-25 27-49 20m480-29-52-33-18 15 22 29 48 19" fill="none" stroke="#8d9da7" stroke-width="1.5" opacity=".59"/>
+<path d="M0 713q35-22 86-7l64 54H0Zm480-19q-49-21-99 8l-52 58h151Z" fill="#414a5d" stroke="#7c8e9c" stroke-width="2"/>
+<path d="M0 734q46-19 89-10m391-17q-37-20-86 8" fill="none" stroke="#a9afb1" stroke-opacity=".53" stroke-width="1.5"/>
+<g fill="none" stroke="#778f91" stroke-width="2" opacity=".64"><path d="M28 725q0-23-8-32m8 32q8-21 21-24m-25 19-12-13m422-2q-1-18 10-26m-10 26q-9-15-19-17m20 14 19-10"/></g>
+<ellipse cx="121" cy="253" rx="183" ry="44" fill="url(#fogVapor)" opacity=".57"/><ellipse cx="432" cy="288" rx="149" ry="35" fill="url(#fogVapor)" opacity=".62"/>
+</svg>

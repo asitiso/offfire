@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="760" viewBox="0 0 360 760" preserveAspectRatio="none">
+<title>골목 야간 지도 바탕</title>
+<defs><linearGradient id="chart" x2="0%" y2="100%"><stop stop-color="#3e314d" stop-opacity=".79"/><stop offset="1" stop-color="#211e36" stop-opacity=".91"/></linearGradient><pattern id="plot" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 1h24M1 0v24" fill="none" stroke="#bf9eb5" stroke-opacity=".09"/></pattern></defs>
+<rect width="360" height="760" rx="18" fill="url(#chart)"/><rect width="360" height="760" rx="18" fill="url(#plot)"/>
+<rect x="4" y="4" width="352" height="752" rx="14" fill="none" stroke="#b38ea6" stroke-opacity=".4"/>
+<g fill="#9a819a" stroke="#b6a0b2" stroke-width="1" opacity=".22">
+<path d="M12 33l45-15 39 5-5 19-43 10-36 4zM291 16l47 11v45l-40-10-13-16zM10 90l48-23 26 15-18 22 10 33-28 14-37-16zM297 90l44 10-8 27 13 29-40 22-18-30zM15 193l37-17 19 21-11 26-43 18zm295 26 32-21 7 49-34 23-20-14zM11 286l50-33 23 28-17 29-50 23zm291 18 48-18-3 57-36 19-27-22zM14 401l37-38 29 21-10 29-50 25zm278-15 54-18 3 56-42 25-22-29zM9 469l42-28 26 19-9 40-50 13zm283 10 50-26 8 54-42 16-20-17zM12 549l45-23 24 25-15 29-48 16zm285 18 52-18-7 49-36 18-15-22zM13 636l39-18 27 19-14 24-48 15zm286 14 51-25-8 55-29 15-22-18zM16 722l53-28 34 16-30 29-48 4zm273-4 47-17 15 45-54-3z"/>
+</g><path d="M4 167q57-17 106-6m147 23q43-31 99-19M5 351q56 2 102-27m150 37q56 19 100-6M5 611q49-2 96-34m152 40q58 9 102-12" fill="none" stroke="#bf9eb1" stroke-width="1.4" opacity=".25"/>
+</svg>

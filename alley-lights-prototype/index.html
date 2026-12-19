@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17152e"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="조명을 돌리고 차양을 내려, 조용한 밤 골목에 불을 밝혀요.">
+<title>불 꺼진 골목</title><link rel="icon" href="./assets/icon.svg"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./styles.css"></head>
+<body><main class="game" id="game"><div class="backdrop" aria-hidden="true"><img id="scene-art" class="scene-art" alt="" hidden></div>
+<header class="mast"><div class="mastline"><button type="button" id="sound-toggle" class="sound-toggle" data-action="sound-toggle" aria-label="효과음 켜기" aria-pressed="false"></button><div class="edition"><span class="glint">✦</span> 밤 골목 일지 <span class="line"></span><span id="page"></span></div><button type="button" id="map-toggle" class="map-toggle" data-action="map-open">✦ 골목 지도</button></div>
+<h1 id="title">불 꺼진 골목</h1><p class="chapter" id="chapter"></p><div class="bookmark-slot" id="bookmark" hidden></div></header>
+<div class="scene" id="scene"></div>
+<footer class="controls" id="controls"></footer>
+<div class="live" id="live" role="status" aria-live="polite"></div>
+</main><div class="rotate">✦<strong>세로로 돌려주세요</strong><small>조용한 골목은 세로 화면에서 열려요.</small></div>
+<noscript>이 게임을 하려면 브라우저의 JavaScript가 필요합니다.</noscript>
+<script type="module" src="./app.mjs"></script></body></html>

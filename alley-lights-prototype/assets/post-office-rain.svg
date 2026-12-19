@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="760" viewBox="0 0 480 760">
+<title>빗소리 우체국</title>
+<defs>
+ <linearGradient id="rainSky" x2="0%" y2="100%"><stop stop-color="#171c30"/><stop offset=".67" stop-color="#425768"/><stop offset="1" stop-color="#6f7688"/></linearGradient>
+ <linearGradient id="rainRoad" x2="0%" y2="100%"><stop stop-color="#606578"/><stop offset=".46" stop-color="#333e56"/><stop offset="1" stop-color="#1d2539"/></linearGradient>
+ <linearGradient id="zinc" x2="70%" y2="100%"><stop stop-color="#71889b"/><stop offset="1" stop-color="#353950"/></linearGradient>
+ <linearGradient id="postBrick" x2="100%" y2="100%"><stop stop-color="#8c5d66"/><stop offset="1" stop-color="#4c435c"/></linearGradient>
+ <linearGradient id="reflection" x2="0%" y2="100%"><stop stop-color="#e1b094" stop-opacity=".4"/><stop offset="1" stop-color="#ad8893" stop-opacity="0"/></linearGradient>
+ <radialGradient id="wetLight"><stop stop-color="#a8b9d4" stop-opacity=".3"/><stop offset="1" stop-color="#a8b9d4" stop-opacity="0"/></radialGradient>
+ <pattern id="postTiles" width="18" height="9" patternUnits="userSpaceOnUse"><path d="M0 0q9 15 18 0" fill="none" stroke="#9cacc0" stroke-opacity=".31"/></pattern>
+ <pattern id="postWall" width="27" height="15" patternUnits="userSpaceOnUse"><path d="M0 .5h27M0 7.5h27M8 0v7m11 1v7" stroke="#e7a79c" stroke-opacity=".23" fill="none"/></pattern>
+ <pattern id="rainStreaks" width="57" height="62" patternUnits="userSpaceOnUse"><path d="M12 2 6 16M40 31l-5 13m21 9-2 5M17 43l-3 8" stroke="#b4c8e2" stroke-width=".8" stroke-opacity=".23"/></pattern>
+ <symbol id="wetWindow" viewBox="0 0 36 53"><path d="M2 50V17Q18-6 34 17v33Z" fill="#9c7880" stroke="#313447" stroke-width="3"/><path d="M18 8v42M4 25h28" stroke="#584d60" stroke-width="2"/><path d="M0 49h36v4H0Z" fill="#596077"/></symbol>
+</defs>
+<rect width="480" height="760" fill="url(#rainSky)"/>
+<ellipse cx="253" cy="187" rx="198" ry="165" fill="url(#wetLight)"/>
+<!-- Slate roofs and distant bridge -->
+<path d="M0 143l58-31 56 21 42-37 40 34 33-18 27 33 30-55 46 38 48-24 51 13 49 35v121H0Z" fill="#3d455e"/>
+<path d="M117 165l31-34 26 21 25-8 24 19v75H117zm145-9 35-44 43 45v91h-78z" fill="#555a71"/>
+<path d="M199 229v-42l20-22h46l28 23v46" fill="#535b72" stroke="#69758b" stroke-width="3"/><path d="M224 226v-28q16-25 37 0v28" fill="#847787"/>
+<g stroke="#8792a5" opacity=".5"><path d="M179 204h127m-111 13h104" stroke-width="2"/><path d="M202 206v12m14-12v12m60-12v12m12-12v12"/></g>
+<path d="M217 230 0 409v351h480V410L270 230Z" fill="url(#rainRoad)"/>
+<path d="M205 248 0 458m286-209 194 211m-297-183L0 535m308-251 172 260" stroke="#8c899b" opacity=".35" fill="none" stroke-width="2"/>
+<path d="M127 344q131 26 231 0M70 404q174 29 338 0M13 476q238 40 458 1M0 569q241 48 480 6M0 669q240 52 480 7M220 257l-76 503m118-487 66 487" stroke="#a3a7bc" stroke-opacity=".25" fill="none"/>
+<!-- Foreground post office and cool grey opposite shop -->
+<path d="M0 104h116l79 82v140L0 437Z" fill="url(#postBrick)" stroke="#333447" stroke-width="4"/><path d="M0 104h116l79 82v140L0 437Z" fill="url(#postWall)"/>
+<path d="M-13 117 54 55l59 22 84 108-33 1-56-67H0Z" fill="url(#zinc)" stroke="#75869a" stroke-width="2"/>
+<path d="M-13 117 54 55l59 22 84 108-33 1-56-67H0Z" fill="url(#postTiles)"/>
+<path d="M0 128h105l66 62-5 7-68-60H0Z" fill="#383950"/><path d="M166 188v128l-20 13v37" stroke="#333a52" stroke-width="7" fill="none"/><path d="M168 189v129l-19 12v36" stroke="#a1a9bb" stroke-width="1.1" fill="none"/>
+<use href="#wetWindow" x="22" y="145" width="41" height="57"/><use href="#wetWindow" x="80" y="147" width="34" height="58"/>
+<path d="M23 224h78l20 19-101 26Z" fill="#58475b" stroke="#aa889b" stroke-width="2"/>
+<path d="M51 233h23v13H51Zm0 0 11 8 12-8" fill="none" stroke="#d3b19e" stroke-width="1.6"/>
+<path d="M0 276 117 245l39 29L0 329Z" fill="#587c8c" stroke="#91a5ad" stroke-width="2"/><path d="M0 282 119 249m-119 48 134-36m-134 48 145-38" stroke="#b1c2c7" opacity=".35"/>
+<path d="M0 328 156 273v8L0 343Z" fill="#3e586e" stroke="#718994" stroke-width="1.2"/>
+<path d="M16 343 97 314v53l-81 43Z" fill="#39384e" stroke="#b08791" stroke-width="2"/>
+<path d="M30 348 84 329v29l-54 26Z" fill="#9c7880" opacity=".56"/><path d="M57 338v36" stroke="#54485d" stroke-width="2"/>
+<path d="M480 94 349 119l-64 74v131l195 100Z" fill="#4d566d" stroke="#303547" stroke-width="4"/>
+<path d="M480 91 344 110l-60 83 29-5 40-53 127-15Z" fill="url(#zinc)" stroke="#8493a8" stroke-width="2"/>
+<path d="M480 91 344 110l-60 83 29-5 40-53 127-15Z" fill="url(#postTiles)"/>
+<path d="M478 152 357 156v166l123 67m-123-233-70 60m69-35-67 55" stroke="#8594a7" stroke-width="1.8" fill="none" opacity=".5"/>
+<use href="#wetWindow" x="426" y="165" width="41" height="55"/><use href="#wetWindow" x="370" y="169" width="37" height="51"/>
+<path d="M302 265l44-36 134 39v43Z" fill="#6a5d75" stroke="#a394a5" stroke-width="2"/><path d="M319 252l21 8 33-22 12 5-29 24 18 6 28-26 14 4-23 28 19 7 21-31 14 4-17 33 20 6 15-32 12 4-11 33 14 5" fill="none" stroke="#ad879e" opacity=".55" stroke-width="4"/>
+<path d="M470 309v102m-151-145v69" stroke="#35374a" stroke-width="5"/>
+<!-- Folded umbrellas and damp pavement reflections -->
+<path d="M415 371l-6-81-8 23-9 44 8 22 9 3Zm27 7-15-89-3 42-4 21 12 25Z" fill="#6e667e" stroke="#a28ba1" stroke-width="1.4"/>
+<path d="M408 292v-10q-2-6-6-2m23 10-2-10q-5-5-7 0m-28 89v39h61v-34" stroke="#8c8096" stroke-width="2" fill="none"/>
+<path d="M23 417l55-15 99 108-85 14Zm348-14 51 18-53 120-68-27Z" fill="url(#reflection)" opacity=".52"/>
+<g fill="none" stroke="#a8b8c9" opacity=".43"><path d="M22 481q48-10 93-7m-63 14h77m-101 12 22-1m331-24 39 2m-62 20q46 9 72 4m-82 16 31 4m-267 15q67-7 97 4m-42 10h65M4 628q47-18 103-12m250 36q73 15 123 6"/><ellipse cx="109" cy="574" rx="20" ry="4"/><ellipse cx="377" cy="560" rx="31" ry="5"/><ellipse cx="52" cy="659" rx="22" ry="5"/></g>
+<path d="M10 511h33m-40 5h45m-44 5h49m375-8h49m-58 5h61m-62 5h62" fill="none" stroke="#ada4b5" stroke-width="1.3" opacity=".6"/>
+<rect width="480" height="760" fill="url(#rainStreaks)"/>
+</svg>

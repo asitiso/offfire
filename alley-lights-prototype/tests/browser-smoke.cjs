@@ -1,0 +1,88 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',args:['--no-sandbox']});
+ try{
+ for(const [w,h] of [[360,800],[390,844],[430,932]]){
+  const ctx=await browser.newContext({viewport:{width:w,height:h},isMobile:true,hasTouch:true,deviceScaleFactor:1});
+  const p=await ctx.newPage(), errors=[], failed=[], external=[];
+  p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)failed.push(r.status()+' '+r.url())});
+  p.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith('http://127.0.0.1:8137'))external.push(r.url())});
+  await p.goto('http://127.0.0.1:8137/',{waitUntil:'networkidle'});
+  const box=await p.locator('.hotspot').first().boundingBox();assert.ok(box.width>=44&&box.height>=44);
+  assert.equal(await p.locator('#sound-toggle').getAttribute('aria-pressed'),'false');
+  const soundBox=await p.locator('#sound-toggle').boundingBox(), mapBox=await p.locator('#map-toggle').boundingBox();
+  assert.ok(soundBox.width>=44 && soundBox.x+soundBox.width<mapBox.x);
+  const dims=await p.evaluate(()=>[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,innerHeight]);assert.equal(dims[0],dims[1]);assert.equal(dims[2],dims[3]);
+  assert.equal(await p.locator('[data-action=next]:visible').count(),0);
+  const tap=async(a,i)=>p.locator('[data-action="'+a+'"]'+(i===undefined?'':'[data-index="'+i+'"]')).tap();
+  if(w===390)await p.screenshot({path:'/tmp/alley-stage1.png'});
+  await tap('goal-find',0);assert.equal(await p.locator('[data-goal-spot=light]').count(),1);
+  await tap('goal-find',1);assert.equal(await p.locator('[data-goal-spot=shadow]').count(),1);
+  await tap('goal-find',1);assert.equal(await p.locator('[data-goal-spot]').count(),0);
+  const goalBox=await p.locator('[data-action=goal-find]').first().boundingBox();assert.ok(goalBox.height>=44);
+  await tap('lamp',0);assert.equal(await p.locator('[data-action=next]:visible').count(),1);
+  await tap('undo');assert.equal(await p.locator('[data-action=next]:visible').count(),0);
+  await tap('lamp',0);await tap('next');assert.match(await p.locator('#chapter').textContent(),/차양/);
+  await tap('map-open');assert.equal(await p.locator('[data-route-state=locked]').count(),12);
+  await tap('route-pick',0);assert.match(await p.locator('#chapter').textContent(),/연습/);
+  await tap('lamp',0);await tap('next');assert.equal(await p.locator('.route-map').count(),1);
+  await tap('map-close');assert.match(await p.locator('#chapter').textContent(),/차양/);
+  await tap('awning',0);
+  await p.reload({waitUntil:'networkidle'});
+  assert.match(await p.locator('#chapter').textContent(),/차양/);
+  assert.match(await p.locator('#bookmark').textContent(),/이어서 진행 중/);
+  await tap('undo');assert.equal(await p.locator('[data-action=next]:visible').count(),0);
+  await tap('awning',0);await tap('next');assert.match(await p.locator('#chapter').textContent(),/마지막/);
+  await tap('lamp',0);await tap('lamp',1);assert.equal(await p.locator('[data-action=next]:visible').count(),0);
+  await tap('awning',0);if(w===390)await p.screenshot({path:'/tmp/alley-stage3.png'});
+  await tap('next');assert.match(await p.locator('#chapter').textContent(),/빗소리 우체국/);
+  await tap('lamp',0);await tap('lamp',1);await tap('awning',0);await tap('awning',1);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/새벽 극장/);
+  await tap('lamp',0);await tap('lamp',1);await tap('lamp',2);await tap('awning',0);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/달빛 거울점/);
+  await tap('lamp',0);await tap('mirror',0);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/별빛 전망대/);
+  await tap('mirror',0);await tap('mirror',1);await tap('awning',0);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/유리 온실/);
+  await tap('lamp',0);await tap('lamp',1);await tap('lamp',1);await tap('lamp',1);await tap('mirror',0);await tap('mirror',1);await tap('awning',0);
+  assert.equal(await p.locator('[data-glasshouse=on]').count(),1);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/은물결 부두/);
+  await tap('lamp',0);assert.equal(await p.locator('[data-splitter=on]').count(),1);
+  await tap('awning',0);await tap('next');
+  assert.match(await p.locator('#chapter').textContent(),/새벽 기차역/);
+  await tap('lamp',0);await tap('mirror',0);await tap('awning',0);
+  assert.equal(await p.locator('[data-platform-clock=on]').count(),1);
+  assert.equal(await p.locator('[data-rail-car=off]').count(),1);
+  await tap('next');assert.match(await p.locator('#chapter').textContent(),/등불 밤시장/);
+  await p.locator('#scene-art').evaluate(el=>el.decode());
+  await tap('lamp',0);await tap('lamp',1);await tap('lamp',1);await tap('mirror',0);await tap('awning',0);
+  assert.equal(await p.locator('[data-market-craft=on]').count(),1);
+  assert.equal(await p.locator('[data-market-shutter=off]').count(),1);
+  await tap('next');assert.match(await p.locator('#chapter').textContent(),/첫빛 옥상정원/);
+  await tap('lamp',0);assert.equal(await p.locator('[data-splitter=on]').count(),2);
+  await tap('lamp',1);await tap('awning',0);
+  assert.equal(await p.locator('[data-roof-barrel=on]').count(),1);
+  await tap('next');assert.match(await p.locator('#chapter').textContent(),/안개 등대/);
+  await tap('lamp',0);await tap('lamp',1);await tap('awning',0);await tap('awning',1);await tap('mirror',0);
+  assert.equal(await p.locator('[data-fog-tower=on]').count(),1);
+  await tap('next');assert.match(await p.locator('#chapter').textContent(),/새벽 물레방앗간/);
+  await tap('lamp',0);await tap('lamp',1);await tap('lamp',2);
+  await tap('awning',0);await tap('awning',1);await tap('mirror',0);await tap('mirror',1);
+  assert.equal(await p.locator('[data-mill-wheel=on]').count(),1);
+  await tap('next');await p.locator('.ending img').evaluate(el=>el.decode());assert.match(await p.locator('.ending').textContent(),/불이 돌아왔어요/);
+  if(w===390)await p.screenshot({path:'/tmp/alley-ending.png'});
+  await tap('restart');assert.match(await p.locator('#chapter').textContent(),/빵집/);
+  if(w===390){
+   await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
+   await ctx.setOffline(true);await p.reload();await tap('lamp',0);assert.equal(await p.locator('[data-action=next]:visible').count(),1);
+   await ctx.setOffline(false);
+   await p.setViewportSize({width:844,height:390});assert.equal(await p.locator('.rotate').isVisible(),true);
+   assert.equal(await p.locator('#game').isVisible(),false);
+  }
+  assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
+  await ctx.close();console.log(w+'×'+h+' 터치 완주·되돌리기·재시작·화면 넘침 검사 PASS');
+ }
+ } finally {await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
